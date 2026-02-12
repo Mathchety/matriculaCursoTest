@@ -13,11 +13,11 @@ namespace matriculaCursoTest.Models
         {
             Nome = nome;
         }
-
         public string Nome { get; set; }
-        public List<Pessoa> Alunos { get; set; }
-        public List<int> Ra { get; set; }
 
+        //Teste Usando Dicionário
+        public Dictionary<int, string> AlunosMatriculados = new Dictionary<int, string>();
+        //
         public int GerarRa(int min, int max)
         {
             int num = 0;
@@ -25,7 +25,7 @@ namespace matriculaCursoTest.Models
             while (condition)
             {
                 int random = rnd.Next(min, max);
-                if (!Ra.Contains(random))
+                if (!AlunosMatriculados.ContainsKey(random))
                 {
                     num = random;
                     condition = false;
@@ -37,29 +37,48 @@ namespace matriculaCursoTest.Models
         public void AdicionarAluno(Pessoa aluno)
         {
             int _ra = GerarRa(min: 1000, max: 9999);
-            Alunos.Add(aluno);
-            Ra.Add(_ra); 
-            
+            //Teste
+            AlunosMatriculados.Add(_ra, aluno.NomeCompleto);
         }
-        public bool RemoverAluno(Pessoa aluno)
+        public void RemoverAluno(Pessoa aluno)
         {
-            int index = Alunos.IndexOf(aluno);
-            Alunos.Remove(aluno); 
-
-           return Ra.Remove(Ra[index]);
+            //Teste
+            try
+            {
+                if (AlunosMatriculados.ContainsValue(aluno.NomeCompleto))
+                {
+                    foreach (var i in AlunosMatriculados)
+                    {
+                        if (i.Value.Equals(aluno.NomeCompleto))
+                        {
+                            AlunosMatriculados.Remove(i.Key);
+                        }
+                    }
+                }
+                else
+                {
+                    throw new Exception("Aluno não encontrado!");
+                }
+            }catch(Exception ex)
+            {
+                Console.WriteLine(ex.Message);
+            }
         }
         public int ObterQntdDeAlunosMatriculados()
         {
-            int quantidade = Alunos.Count;
+            //Teste
+            int quantidade = AlunosMatriculados.Count;
+            Console.WriteLine($"Quantidade de alunos {quantidade}");
             return quantidade;
         }
         public void ListarAlunos()
         {
             Console.WriteLine($"Alunos do curso de: {Nome}");
-            foreach (Pessoa aluno in Alunos)
+            //Teste
+            foreach (var aluno in AlunosMatriculados)
             {
-                Console.WriteLine($"Aluno: {aluno.NomeCompleto} - RA: {Ra[Alunos.IndexOf(aluno)]}");
-            } 
+                Console.WriteLine($"Aluno: {aluno.Value} - RA: {aluno.Key}");
+            }
             Console.WriteLine("");
         }
     }

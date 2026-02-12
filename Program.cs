@@ -7,8 +7,6 @@ Pessoa p4 = new Pessoa("Leonardo", "Paradox");
 Pessoa p5 = new Pessoa("Melissa", "Anã");
 
 Curso cursoDeAlemao = new Curso("Alemão");
-cursoDeAlemao.Alunos = new List<Pessoa>();
-cursoDeAlemao.Ra = new List<int>();
 
 cursoDeAlemao.AdicionarAluno(p1);
 cursoDeAlemao.AdicionarAluno(p2);
@@ -19,6 +17,8 @@ cursoDeAlemao.ListarAlunos();
 
 cursoDeAlemao.RemoverAluno(p2);
 cursoDeAlemao.RemoverAluno(p4);
+//cursoDeAlemao.RemoverAluno(p4);
+cursoDeAlemao.ObterQntdDeAlunosMatriculados();
 cursoDeAlemao.ListarAlunos(); 
 
 
