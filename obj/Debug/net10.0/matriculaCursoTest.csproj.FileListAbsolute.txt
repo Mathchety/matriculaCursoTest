@@ -1,0 +1,15 @@
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\bin\Debug\net10.0\matriculaCursoTest.exe
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\bin\Debug\net10.0\matriculaCursoTest.deps.json
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\bin\Debug\net10.0\matriculaCursoTest.runtimeconfig.json
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\bin\Debug\net10.0\matriculaCursoTest.dll
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\bin\Debug\net10.0\matriculaCursoTest.pdb
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\matriculaCursoTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\matriculaCursoTest.AssemblyInfoInputs.cache
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\matriculaCursoTest.AssemblyInfo.cs
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\matriculaCursoTest.csproj.CoreCompileInputs.cache
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\matriculaCursoTest.sourcelink.json
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\matriculaCursoTest.dll
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\refint\matriculaCursoTest.dll
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\matriculaCursoTest.pdb
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\matriculaCursoTest.genruntimeconfig.cache
+C:\Users\mathe\OneDrive\Documentos\DIO-Projetos\matriculaCursoTest\obj\Debug\net10.0\ref\matriculaCursoTest.dll
